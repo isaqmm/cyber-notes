@@ -1,0 +1,70 @@
+
+
+🧠 TÍTULO
+
+Laboratório de Cybersegurança – Simulação de Ataque e Defesa (Blue Team)
+
+🎯 OBJETIVO
+
+Simular um cenário real de ataque e defesa em ambiente controlado, com foco em:
+
+entender como ataques acontecem
+analisar logs de segurança
+desenvolver pensamento de Blue Team
+aprender a identificar tentativas de invasão
+🖥️ AMBIENTE UTILIZADO
+Kali Linux → máquina atacante
+Ubuntu → servidor (alvo)
+Windows → sistema principal
+⚙️ O QUE FOI CONFIGURADO
+🔐 1. Servidor SSH no Ubuntu
+instalação de serviço de acesso remoto
+ativação do serviço
+exposição de porta para testes
+
+👉 objetivo: permitir tentativa de login remoto
+
+⚔️ 2. Simulação de ataque com Hydra (Kali)
+tentativa de acesso via força bruta
+uso de lista de senhas
+simulação de ataque real
+
+👉 objetivo: entender como um invasor tenta acessar sistemas
+
+🛡️ 3. Análise de logs no Ubuntu
+uso de comandos como:
+grep
+tail
+leitura de arquivos de log (/var/log)
+
+👉 objetivo: identificar tentativas de invasão
+
+🤖 4. Script de monitoramento
+criação de script em bash
+contagem de tentativas de login
+identificação de comportamento suspeito
+
+👉 objetivo: automatizar detecção de ataques
+
+🧠 PRINCIPAIS APRENDIZADOS
+ataques dependem de serviços abertos (ex: SSH)
+força bruta é um método comum de invasão
+logs registram todas as tentativas
+é possível detectar ataques analisando padrões
+defesa depende de monitoramento constante
+🔥 VISÃO PRÁTICA
+
+Este laboratório simula um cenário real onde:
+
+um atacante tenta acessar um sistema
+o sistema registra todas as ações
+um analista identifica e responde ao incidente
+🚀 OBJETIVO FINAL DO PROJETO
+
+Ao final do treinamento, o objetivo é:
+
+identificar máquinas na rede
+descobrir portas abertas
+simular ataques controlados
+analisar logs e detectar invasões
+implementar medidas de defesa

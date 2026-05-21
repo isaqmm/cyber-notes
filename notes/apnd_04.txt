@@ -1,0 +1,61 @@
+FLUXO DE DADOS:
+__________________________________________________________________________________
+Encapsulamento e Endereçamento Lógico — A comunicação entre cliente e servidor depende da combinação de três fatores: o IP (quem é a máquina), o Protocolo de Transporte (como os dados são levados - TCP/UDP) e a Porta (qual serviço vai receber o dado). O processo de enviar uma imagem envolve o fatiamento dos dados pelo TCP e a etiquetagem com a porta de destino correta. O roteador, através do NAT, gerencia essas conexões para garantir que a resposta do servidor retorne exatamente para o dispositivo que iniciou a solicitação.
+
+__________________________________________________________________________________
+investigação e processo 
+
+Diferenciação entre Artefatos e Serviços — A investigação do PID 4700 revelou o executável /usr/bin/wsdd. Através da análise do caminho e do nome, confirmou-se que se trata de um serviço legítimo de descoberta de rede (Samba/WSD). Este exercício demonstra a importância de validar se um processo "estranho" é um malware ou um serviço nativo (bloatware ou daemon de sistema) antes de tomar ações punitivas como o kill -9.
+
+__________________________________________________________________________________
+
+COMO LOCALIZAR O IP PORTAS ENFIM DO SERVIDOR:
+__________________________________________________________________________________
+
+codigo para ver seu ip privado no linux-- ip a = ja no cmd é ipconfig 
+
+
+codigo no para ver qm esta fazendo o tunel no seu pc-- sudo ss -tulpn
+
+codigo para ver qm esta fazendo o tunel no seu pc no powershel -- Get-NetTCPConnection -State Established | Select-Object LocalAddress, LocalPort, RemoteAddress, RemotePort, OwningProcess, @{Name="ProcessName";Expression={(Get-Process -Id $_.OwningProcess).ProcessName}}
+
+codigo para ver os arquivos abertos -- lsof
+-i (Internet): Esse é o filtro mágico. Ele diz ao comando: "Ei, não me mostre arquivos de texto ou do sistema. Me mostre apenas o que for de Internet/Rede".
+
+-n (Numeric): Impede o comando de tentar adivinhar nomes de sites. Ele mostra o IP direto (192.168...), o que deixa o comando muito mais rápido.
+
+1. Identificação de Endereçamento (IP)
+
+Comando: ip a
+
+O que faz: Exibe as interfaces de rede do seu computador e o seu endereço IP atual (seu "RG" na rede local). É o ponto de partida para saber onde você está na rede.
+
+2. Monitoramento de Sockets e Portas
+
+Comando: sudo ss -tulpn
+
+O que faz: Lista todas as portas que estão abertas ("ouvindo") e as conexões ativas. Ele mostra o protocolo (TCP/UDP), o número da porta e, o mais importante, o PID do programa dono daquela conexão.
+
+3. Rastreamento de Binários (Investigação do "Dono")
+
+Comando: ps -fp [PID]
+
+O que faz: Com o número do PID em mãos (que você pegou no comando anterior), este comando revela o caminho exato no HD onde o programa está executando (ex: /usr/bin/python3). Essencial para saber se um processo é legítimo ou um invasor.
+
+4. Mapeamento de Arquivos e Rede
+
+Comando: sudo lsof -i
+
+O que faz: Atua como um "dedo-duro" do sistema. Ele mostra detalhadamente qual processo abriu qual conexão de internet, tratando a conexão como um arquivo aberto no Linux.
+
+5. Navegação e Leitura de Logs
+
+Comando: | less (usado após outros comandos, ex: comando | less)
+
+O que faz: Cria uma interface de leitura para saídas de texto muito grandes. Permite subir e descer com as setas do teclado e sair da visualização apertando a tecla "q".
+
+6. Teste de Conectividade (Sinal)
+
+Comando: ping [IP]
+
+O que faz: Envia um pacote ICMP para outra máquina para verificar se ela está ligada e respondendo. É o teste básico para saber se o caminho entre dois pontos na rede está livre. 

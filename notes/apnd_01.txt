@@ -1,0 +1,46 @@
+COMO CRIAR UM DOCUMENTO :
+
+codigo -- touch documento.txt
+codigo para editar -- nano documento.txt
+codigo para salvar -- control 0
+codigo para sair -- control x
+__________________________________________________________________________________
+
+SOBRE PASTAS
+
+codigo para saber em qual pasta está -- pwb
+codigo para ver o conteudo na pasta -- ls
+codigo para ver o conteudo oculto na pasta -- ls -a
+codigo para ver detalhes na pasta -- ls -l
+codigo para ver detalhes do conteudo oculto na pasta -- ls -la
+
+__________________________________________________________________________________
+
+sobre o comando cd
+
+cd / -- Significa ir para a Raiz. É o ponto de partida de todo o sistema operacional, onde ficam as pastas do sistema (como /etc e /var).
+
+cd ~ -- Significa ir para a sua Home. É a sua pasta pessoal, onde você tem permissão total para criar e deletar seus arquivos e documentos.
+
+cd .. -- Significa Voltar um nível. Se você estiver dentro de uma pasta e quiser sair para a pasta "pai" dela, use esse comando.
+
+cd - -- Significa voltar para a Pasta Anterior. Funciona como um botão "Voltar" do controle remoto, alternando entre as duas últimas pastas que você visitou.
+
+cd /etc -- Significa entrar na pasta de Configurações. Aqui é o lugar onde o Blue Team investiga quem são os usuários e como o sistema está protegido.
+
+cd /var/log -- Significa entrar na pasta de Logs. É aqui que o Linux escreve o "diário" de tudo o que acontece, essencial para descobrir se alguém tentou invadir.
+
+cd /tmp -- Significa entrar na pasta de Temporários. É um esconderijo comum para malwares, porque é uma pasta que "limpa" sozinha e aceita arquivos de qualquer usuário.
+
+
+__________________________________________________________________________________
+
+COMO APAGAR UMA PASTA OCULTA	
+
+codigo para apagar um documento oculto -- rm .nome do documento
+codigo para apagar uma pasta oculta -- rm -r .nome da pasta
+
+
+__________________________________________________________________________________
+
+	

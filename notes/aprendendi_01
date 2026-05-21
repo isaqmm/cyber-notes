@@ -1,0 +1,36 @@
+entao mano eu tava em outro chat mais de tanta mnsg tava travando eu voiu te passar o q eu aprendi eu to duas semanas aprendendo cyber seguranca na primeira eu aprendi um pouco de redes e tals e na segunda eu aprendi isso Estou estudando para virar SOC Analyst.
+
+Já estudei:
+
+Linux básico:
+ls
+cd
+pwd
+touch
+mkdir
+nano
+cat
+less
+tree
+
+Processos:
+ps
+ps aux
+top
+htop
+
+Rede:
+ip a
+ss -tulpn
+ping
+nmap
+
+Logs:
+grep
+tail
+less
+/var/log
+
+Já fiz até o Dia 6 do meu plano de estudo.
+
+Agora quero continuar para o primeiro laboratório de segurança. blzz enfim mano eu to aprendendo no caso depois de hoje eu iria comecar a montar meu lab meu objetivo é pegar emprego em 6 meses e to me esforcando mt para isso entende entao eu to focando em emprego aprender e ser o melhor mano nesse dia eu ja to comecando a esquecer de bastante coisa e tals codigos e redes assim sabe mais enfim por isso ja vamos para a pratica entende pq ja vamos criar nosso primeiro lab enfim mano fale ai se entendeu e tals 

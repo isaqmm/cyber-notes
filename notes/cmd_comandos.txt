@@ -1,0 +1,19 @@
+EFEITO CHUVA 
+_____________________________________________________________________________
+codigo do efeito chuva -- cmatrix
+codigo do efeito chuva com letras q brilham mais -- cmatrix -b
+codigos do efeito chuva com letras descendo devagar -- cmatrix -o
+codigos do efeito chuva para mudar a cor -- cmatrix -C blue ou red sla 
+
+_____________________________________________________________________________
+
+EFEITO HOLLYWOOD
+
+codigo para efeito -- hollywood 
+
+_____________________________________________________________________________
+
+GERADOR DE CODIGO 
+
+
+find /etc -type f -exec cat {} +

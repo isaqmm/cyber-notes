@@ -1,0 +1,9 @@
+INVESTIGAÇÃO E PROCESSOS -- ver quem esta gastando cpu ou memoria do seu pc 
+__________________________________________________________________________________
+
+codigo para tirar print de seu desempenho no pc -- ps
+codigo para tirar print de seu desemepenho e de td mundo q esta usando -- ps aux
+codigo para ver o seu desempenho em tempo real -- htop 
+codigo para ver o seu desempenho em termpo real em emergencia -- top
+codigo para procurar algo em texto grande -- grep
+

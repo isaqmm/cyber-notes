@@ -1,0 +1,10 @@
+arquivos e investigação-- como criar pastas ver arquivos.txt e etc
+__________________________________________________________________________________
+
+codigo para criar pasta --mkdir
+codigo para ver as pastas de um jeito bonito e pratico -- tree
+codigo para criar documentos --touch documento.txt
+codigo para ler um documento --cat 
+codigo para ler um documento por partes --less
+codigo para modificar documento.txt --nano
+

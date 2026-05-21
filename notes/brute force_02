@@ -1,0 +1,149 @@
+🗓 DIA 1 — Navegação no sistema (HOJE)
+
+Comandos:
+
+pwd
+ls
+ls -l
+ls -a
+cd
+
+Explorar:
+
+/
+ /home
+ /etc
+ /var
+ /var/log
+
+Perguntas que vou fazer:
+
+Onde ficam logs?
+
+Onde ficam usuários?
+
+Se malware quiser se esconder, como faria?
+
+Missão:
+
+Descobrir o que existe dentro de:
+
+/var/log
+/etc
+🗓 DIA 2 — Arquivos e investigação
+
+Comandos:
+
+touch
+mkdir
+nano
+cat
+less
+
+Você vai aprender:
+
+criar arquivos
+ler arquivos
+editar arquivos
+
+Cenário:
+
+Um arquivo estranho aparece no sistema
+
+Pergunta:
+
+Isso é normal? Quem criou?
+
+🗓 DIA 3 — Processos
+
+Comandos:
+
+ps
+top
+htop
+
+Você vai ver:
+
+processos rodando
+uso de CPU
+uso de RAM
+
+Cenário:
+
+Um processo desconhecido está rodando
+
+Pergunta SOC:
+
+Isso pode ser malware?
+
+🗓 DIA 4 — Rede no Linux
+
+Comandos:
+
+ip a
+ss
+netstat
+
+Você vai aprender:
+
+ver IP
+ver conexões
+ver portas abertas
+
+Cenário:
+
+IP desconhecido conectado ao servidor
+
+Pergunta:
+
+Isso é normal?
+
+🗓 DIA 5 — Logs
+
+Comandos:
+
+cat
+tail
+grep
+
+Você vai investigar:
+
+/var/log
+
+Cenário:
+
+várias tentativas de login
+
+Pergunta:
+
+brute force?
+
+🗓 DIA 6 — Investigação completa
+
+Você vai juntar tudo:
+
+processos
+rede
+logs
+arquivos
+
+Cenário:
+
+Servidor pode estar comprometido
+🗓 DIA 7 — PRIMEIRO LABORATÓRIO
+
+Aqui começa a parte divertida.
+
+Laboratório:
+
+Ubuntu
+↓
+simulação de ataque
+↓
+investigar comportamento
+
+Você vai detectar:
+
+enumeração
+port scan
+atividade suspeita

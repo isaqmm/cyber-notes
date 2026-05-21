@@ -1,0 +1,32 @@
+TESTE DE CONECTIVIDADE E DIAGNOSTICO (PING)
+__________________________________________________________________________________
+1. Ping Simples (Infinito)
+
+Comando: ping [IP ou site]
+
+Exemplo: ping google.com
+
+Uso: Testa se há conexão. (Pare com CTRL + C).
+
+2. Ping com Limite de Vezes (Igual no Windows)
+
+Comando: ping -c [número] [IP]
+
+Exemplo: ping -c 4 8.8.8.8
+
+Uso: Ele manda 4 pacotes e para sozinho. Ótimo para scripts.
+
+3. Ping "Rápido" (Flood - Cuidado!)
+
+Comando: sudo ping -f [IP]
+
+Uso: Ele manda pacotes o mais rápido que a rede aguentar. Usado em testes de estresse (só funciona com sudo).
+
+4. Verificando a Própria Placa (Loopback)
+
+Comando: ping 127.0.0.1
+
+Uso: Se você não consegue pingar nem a si mesmo, seu PC está com a rede "quebrada"
+
+codigo para entrar nas portas de outros pc --nmap -v -A localhost
+

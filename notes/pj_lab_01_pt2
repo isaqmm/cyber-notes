@@ -1,0 +1,85 @@
+🎯 O QUE EU FIZ
+
+Montei um laboratório pra simular:
+
+👉 um hacker tentando invadir um sistema
+👉 e eu analisando isso como defesa
+
+🖥️ AMBIENTE
+Kali → atacante
+Ubuntu → alvo
+tudo dentro de VM (seguro)
+🔐 NO UBUNTU
+
+Ativei o SSH (acesso remoto):
+
+sudo apt install openssh-server -y
+sudo systemctl start ssh
+
+Peguei o IP:
+
+ip a
+👤 CRIEI UM USUÁRIO FRACO
+sudo adduser teste
+
+Senha:
+
+123456
+
+👉 isso foi de propósito pra simular erro real
+
+⚔️ NO KALI (ATAQUE)
+
+Preparei lista de senhas:
+
+sudo gzip -d /usr/share/wordlists/rockyou.txt.gz
+
+Rodei o ataque:
+
+hydra -l teste -P /usr/share/wordlists/rockyou.txt -t 4 ssh://IP
+💥 O QUE ACONTECEU
+
+👉 Hydra ficou tentando várias senhas
+👉 até achar a correta
+
+💥 simulando ataque real
+
+🛡️ NO UBUNTU (DEFESA)
+
+Olhei os logs:
+
+sudo grep "Failed password" /var/log/auth.log
+🔍 O QUE EU VI
+
+Exemplo:
+
+Failed password for teste from 192.168.x.x port 42758 ssh2
+🧠 O QUE ISSO SIGNIFICA
+alguém tentou entrar
+IP do atacante aparece
+várias tentativas = ataque
+porta aleatória = normal (lado do atacante)
+💡 O QUE EU APRENDI
+
+👉 ataque precisa:
+
+IP
+porta aberta
+serviço ativo
+senha fraca
+
+👉 logs mostram tudo
+👉 ataque de força bruta é comum
+👉 SSH é perigoso se mal configurado
+
+🚀 IDEIA PRINCIPAL
+
+💥 eu fiz um ataque e analisei como defender
+
+👉 tipo um treino de hacker vs segurança
+👉 estilo xadrez (igual eu falei kkk)
+
+🔥 PRÓXIMO PASSO
+aprender a bloquear isso
+usar nmap
+testar mais ataques
